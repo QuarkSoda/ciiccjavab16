@@ -6,6 +6,7 @@ public class ConstructorLesson1 {
         Chicken c2 = new Chicken();
         System.out.println();
     }
+
 }
 
 class Chicken {
