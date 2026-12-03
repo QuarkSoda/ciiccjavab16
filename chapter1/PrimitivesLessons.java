@@ -13,3 +13,4 @@ public class PrimitivesLessons {
         long i = 23L; //it accepts impossible values that goes beyond the average MAX and MIN values
     }
 }
+//remember to take the link in github to send the task1
