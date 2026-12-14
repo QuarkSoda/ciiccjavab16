@@ -1,4 +1,5 @@
 package chapter3;
+
 import java.time.*;
 
 public class DatesadnTimes{
@@ -29,6 +30,15 @@ public class DatesadnTimes{
         //LocalDateTime plus or minus -Years, Months, Weeks, Days, Hours, Minutes, Seconds, Nanos
         System.out.println(ldt1.plusDays(21).plusHours(2));
 
+
+        LocalDate dob = LocalDate.of(2003, 11, 28);
+        Period age = Period.between(dob, LocalDate.now());
+
+        System.out.println("You are now " + age.getYears() + " years old");
+
+        LocalTime timeIn = LocalTime.of(6,25);
+        Duration workHours = Duration.between(timeIn, LocalTime.of(16, 0));
         
+        System.out.println(workHours);
     }    
 }
